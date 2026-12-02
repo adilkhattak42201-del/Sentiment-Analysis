@@ -1,33 +1,41 @@
-<p align="center"><img src="banner.svg" alt="Sentiment Analysis" width="100%"></p>
+<p align="center">
+  <img src="banner.svg" width="100%" alt="Sentiment Analysis — VADER NLP pipeline for customer reviews" />
+</p>
 
 # Sentiment Analysis
 
-NLP project that classifies text as positive or negative.
+An NLP project that scores customer reviews as **positive**, **neutral** or **negative** using VADER, then turns the results into clean summary workbooks for analysis.
 
-## Problem
-<!-- 2-3 lines: kaunsa masla hal kiya gaya hai -->
+## How it works
 
-## Dataset
-<!-- Dataset ka naam aur rows/columns kitne hain -->
+1. Load reviews from `customer_reviews.xlsx`
+2. Clean and prepare the review text
+3. Score each review with NLTK's VADER sentiment analyzer
+4. Label and aggregate the results
+5. Export processed reviews and customer-level insights to Excel
 
-## Tools
-Python · NLP · Text Classification
+## Files
 
-## Approach
-1. Data load aur cleaning
-2. Exploratory analysis
-3. Model / analysis
-4. Evaluation
+| File | Description |
+|---|---|
+| `Sentiment Analysis.ipynb` | Main notebook |
+| `customer_reviews.xlsx` | Input reviews |
+| `final_processed_reviews.xlsx` | Reviews with sentiment scores and labels |
+| `final_customer_insights.xlsx` | Aggregated insights per customer |
 
-## Result
-<!-- Asal number likho, jaise Accuracy: __% -->
+## Requirements
 
-## How to run
+```bash
+pip install pandas nltk matplotlib openpyxl jupyter
 ```
-pip install -r requirements.txt
-jupyter notebook
+
+## Run
+
+```bash
+jupyter notebook "Sentiment Analysis.ipynb"
 ```
 
 ## Author
-Muhammad Adil · AI & Data Science, SZABIST ZABTech, Karachi
-[GitHub](https://github.com/adilkhattak42201-del)
+
+**Muhammad Adil** — AI & Data Science, SZABIST ZABTech, Karachi
+[GitHub](https://github.com/adilkhattak42201-del) · [LinkedIn](https://www.linkedin.com/in/muhammad-adil-744b2a35a/) · [Email](mailto:adilkhattak42201@gmail.com)
